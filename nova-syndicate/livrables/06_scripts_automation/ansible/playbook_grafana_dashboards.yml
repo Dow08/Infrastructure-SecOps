@@ -12,7 +12,7 @@
   vars:
     grafana_url: "http://localhost:{{ grafana_port }}"
     grafana_user: admin
-    grafana_password: admin
+    grafana_password: "{{ vault_grafana_admin_password }}"
     # Dashboards Grafana.com IDs
     dashboards:
       - id: 1860
@@ -131,7 +131,7 @@
         msg:
           - "===== Dashboards Grafana importes ====="
           - "Grafana : http://{{ monitoring_server_ip }}:{{ grafana_port }}"
-          - "Login   : admin / admin"
+          - "Login   : admin (mot de passe dans Ansible Vault)"
           - "Dashboards disponibles :"
           - "  - Node Exporter Full (metriques systeme x3 hosts)"
           - "  - MySQL Overview (MariaDB DB-01)"

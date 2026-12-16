@@ -1,0 +1,12 @@
+# Modèle des secrets Ansible. NE PAS y mettre de vraies valeurs.
+#
+# Créer le vrai fichier chiffré (AES-256) :
+#   ansible-vault create group_vars/all/vault.yml
+# puis y coller ces trois clés avec les vraies valeurs.
+#
+# Lancer les playbooks avec :
+#   ansible-playbook -i inventory.ini site.yml --ask-vault-pass
+
+vault_grafana_admin_password: "<CHANGER>"
+vault_db_password: "<CHANGER>"
+vault_mysqld_exporter_password: "<CHANGER>"

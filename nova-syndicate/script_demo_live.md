@@ -44,8 +44,8 @@ ssh -i C:\Users\Dow\.ssh\bastion_key `
 3. `http://localhost:8080/catalogue.php?cat=outillage` — **Catalogue outillage**
 4. `http://localhost:8080/clients.php` — **Espace pro (DB live)**
 5. `http://localhost:8080/infrastructure.php` — **Infrastructure (vendeur)**
-6. `https://localhost:8443` — **Wazuh dashboard** (login déjà fait : `admin` / `***REMOVED***
-7. `http://localhost:3000` — **Grafana** (login `admin/admin`)
+6. `https://localhost:8443` — **Wazuh dashboard** (login déjà fait, identifiants dans le gestionnaire de mots de passe)
+7. `http://localhost:3000` — **Grafana** (login déjà fait, identifiants dans le gestionnaire de mots de passe)
 8. `http://localhost:9090/targets` — **Prometheus Targets**
 9. `http://localhost:9090/alerts` — **Prometheus Alerts**
 10. `https://192.168.1.166` — **OPNsense Suricata**

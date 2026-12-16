@@ -193,7 +193,7 @@ ssh -i C:\Users\Dow\.ssh\bastion_key `
 Puis Chrome :
 - Prometheus : http://localhost:9090
 - Loki API : http://localhost:3100/ready
-- Grafana : http://localhost:3000 (admin/admin)
+- Grafana : http://localhost:3000 (utilisateur admin, mot de passe dans Ansible Vault)
 
 ---
 

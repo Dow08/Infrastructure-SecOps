@@ -2,8 +2,8 @@
 
 > Infrastructure réseau complète déployée pour un site e-commerce — architecture multi-sites, sécurité Defense in Depth, observabilité temps réel, pipeline DevSecOps intégré.
 
-[![Security Scan](https://github.com/Dow08/Projet_Nova_syndicate_Jedha/actions/workflows/security-scan.yml/badge.svg)](https://github.com/Dow08/Projet_Nova_syndicate_Jedha/actions/workflows/security-scan.yml)
-[![Code Quality](https://github.com/Dow08/Projet_Nova_syndicate_Jedha/actions/workflows/lint.yml/badge.svg)](https://github.com/Dow08/Projet_Nova_syndicate_Jedha/actions/workflows/lint.yml)
+[![Security Scan](https://github.com/Dow08/Infrastructure-SecOps/actions/workflows/security-scan.yml/badge.svg?branch=master)](https://github.com/Dow08/Infrastructure-SecOps/actions/workflows/security-scan.yml)
+[![Code Quality](https://github.com/Dow08/Infrastructure-SecOps/actions/workflows/lint.yml/badge.svg?branch=master)](https://github.com/Dow08/Infrastructure-SecOps/actions/workflows/lint.yml)
 [![Status](https://img.shields.io/badge/status-PoC%20Validé-success)]()
 [![Conformité](https://img.shields.io/badge/conformité-ISO%2027001%20%7C%20ANSSI%20%7C%20NIST-blue)]()
 [![Stack](https://img.shields.io/badge/stack-Terraform%20%7C%20Ansible%20%7C%20Wazuh%20%7C%20Prometheus%20%7C%20Loki-orange)]()
@@ -228,7 +228,7 @@ Projet réalisé dans le cadre du **titre RNCP Niveau 6 — Administrateur d'Inf
 ## Contact
 
 **Auteur** : Dow08 — RNCP 6 AIS — Promotion Jedha 2026
-**Repo** : [github.com/Dow08/Projet_Nova_syndicate_Jedha](https://github.com/Dow08/Projet_Nova_syndicate_Jedha)
+**Repo** : [github.com/Dow08/Infrastructure-SecOps/nova-syndicate](https://github.com/Dow08/Infrastructure-SecOps/tree/master/nova-syndicate)
 
 ---
 

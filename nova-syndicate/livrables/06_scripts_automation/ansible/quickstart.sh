@@ -101,7 +101,7 @@ if [[ "$MODE" == "monitoring" || "$MODE" == "all" ]]; then
   echo ""
   echo "Puis Chrome :"
   echo "  Prometheus : http://localhost:9090"
-  echo "  Grafana    : http://localhost:3000 (admin/admin)"
+  echo "  Grafana    : http://localhost:3000 (admin, mot de passe dans Ansible Vault)"
   echo "  Loki API   : http://localhost:3100/ready"
 fi
 

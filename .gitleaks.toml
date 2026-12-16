@@ -1,7 +1,7 @@
-# Gitleaks config — Nova Syndicate
+# Gitleaks config — Infrastructure-SecOps (tout le dépôt)
 # Allowlist pour éviter les faux positifs sur les placeholders dans la doc
 
-title = "Gitleaks config - Nova Syndicate"
+title = "Gitleaks config - Infrastructure-SecOps"
 
 [extend]
 # Hérite des règles par défaut de Gitleaks
@@ -37,16 +37,11 @@ regexes = [
 ]
 
 # Chemins à exclure entièrement
+# Seuls les fichiers générés ou binaires sont exclus : la documentation est scannée
+# (c'est dans un fichier de doc exclu qu'un mot de passe avait échappé au scan).
 paths = [
-    # Documentation pure (markdown explicatif)
-    '''(?i)README\.md$''',
-    '''(?i)SECURITY\.md$''',
-    '''pitches_soutenance\.md$''',
-    '''script_demo_live\.md$''',
-    '''reprise.*\.md$''',
-    '''progress.*\.md$''',
-    '''canva_candidats.*\.md$''',
-    # Build artefacts
     '''node_modules/.*''',
     '''__pycache__/.*''',
+    '''(^|/)Build/image_iso/.*''',
+    '''(^|/)\.terraform/.*''',
 ]

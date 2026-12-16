@@ -49,14 +49,6 @@
           - "Wazuh installed. Credentials in : /var/log/wazuh-passwords.txt"
           - "Dashboard URL : https://{{ ansible_host }}"
 
-    - name: Read admin password
-      shell: |
-        grep -A1 "username: 'admin'" /var/ossec/etc/wazuh-passwords.txt | tail -1 | awk '{print $2}' | tr -d "'"
-      register: admin_pwd
-      changed_when: false
-      failed_when: false
-
-    - name: Print admin password
-      debug:
-        var: admin_pwd.stdout
+    # Le mot de passe admin n'est plus affiché dans la sortie Ansible (journaux, captures).
+    # Le lire directement sur le serveur : sudo tar -O -xf wazuh-install-files.tar wazuh-install-files/wazuh-passwords.txt
 

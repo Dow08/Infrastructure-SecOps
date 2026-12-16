@@ -292,7 +292,7 @@
 
     - name: Create MariaDB user for exporter
       shell: |
-        mysql -e "CREATE USER IF NOT EXISTS 'exporter'@'localhost' IDENTIFIED BY '<EXPORTER_PASSWORD>' WITH MAX_USER_CONNECTIONS 3;"
+        mysql -e "CREATE USER IF NOT EXISTS 'exporter'@'localhost' IDENTIFIED BY '{{ vault_mysqld_exporter_password }}' WITH MAX_USER_CONNECTIONS 3;"
         mysql -e "GRANT PROCESS, REPLICATION CLIENT, SELECT ON *.* TO 'exporter'@'localhost';"
         mysql -e "FLUSH PRIVILEGES;"
       args:
@@ -304,7 +304,7 @@
         content: |
           [client]
           user=exporter
-          password=<EXPORTER_PASSWORD>
+          password={{ vault_mysqld_exporter_password }}
           host=localhost
         owner: "{{ me_user }}"
         group: "{{ me_user }}"

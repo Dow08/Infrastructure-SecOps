@@ -110,8 +110,8 @@
 
 ## 10. Samba4 AD — Clavier AZERTY en console
 
-**Rappel :** Le mot de passe AD `<AD_PASSWORD>` contient des caractères spéciaux.
+**Rappel :** Le mot de passe AD initial contenait des caractères spéciaux (`@`, `!`).
 Sur clavier AZERTY physique en console QEMU : `@` = AltGr+0, `!` = Maj+!
 
 **Solution :** Utiliser un mot de passe sans caractères spéciaux compliqués pour le PoC.
-Proposition : `<AD_PASSWORD>` (lettres + chiffres uniquement pour les consoles)
+Proposition : un mot de passe long composé de lettres et de chiffres uniquement (pas de caractères spéciaux pour les consoles). Valeur conservée hors du dépôt.

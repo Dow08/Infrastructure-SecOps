@@ -75,7 +75,7 @@ Alternative : ouvrir le `.md` dans **VS Code + Markdown PDF extension** (clic dr
 - **Notion projet** : https://www.notion.so/35ddae11bf0d81b69be1d152bacf14fd
 - **Kanban Tâches** : (sous-page de la page projet)
 - **Budget** : (sous-page de la page projet)
-- **GitHub** : Projet_Nova_syndicate_Jedha (branche main)
+- **GitHub** : Infrastructure-SecOps, dossier `nova-syndicate` (branche master)
 
 ---
 

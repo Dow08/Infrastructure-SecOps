@@ -352,13 +352,19 @@
       retries: 12
       delay: 5
 
+    # === GRAFANA : mot de passe admin depuis Ansible Vault ===
+    - name: Set Grafana admin password (from vault)
+      command: grafana-cli admin reset-admin-password "{{ vault_grafana_admin_password }}"
+      no_log: true
+      changed_when: false
+
     # === GRAFANA DATASOURCES ===
     - name: Configure Prometheus datasource in Grafana
       uri:
         url: "http://localhost:{{ grafana_port }}/api/datasources"
         method: POST
         user: admin
-        password: admin
+        password: "{{ vault_grafana_admin_password }}"
         force_basic_auth: yes
         body_format: json
         body:
@@ -374,7 +380,7 @@
         url: "http://localhost:{{ grafana_port }}/api/datasources"
         method: POST
         user: admin
-        password: admin
+        password: "{{ vault_grafana_admin_password }}"
         force_basic_auth: yes
         body_format: json
         body:
@@ -401,6 +407,6 @@
           - "Prometheus  : http://{{ monitoring_server_ip }}:{{ prometheus_port }}"
           - "Loki API    : http://{{ monitoring_server_ip }}:{{ loki_port }}"
           - "Grafana     : http://{{ monitoring_server_ip }}:{{ grafana_port }}"
-          - "Grafana default login : admin / admin (changer au 1er login)"
+          - "Grafana login : admin (mot de passe dans Ansible Vault)"
           - "===================================="
 

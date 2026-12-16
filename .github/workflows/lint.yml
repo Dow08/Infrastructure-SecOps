@@ -1,10 +1,19 @@
 name: 🧹 Code Quality
 
+# Monorepo : workflow à la racine, limité au dossier nova-syndicate.
 on:
   push:
-    branches: [main]
+    branches: [master]
+    paths:
+      - 'nova-syndicate/**'
+      - '.github/**'
+      - '.gitleaks.toml'
   pull_request:
-    branches: [main]
+    branches: [master]
+    paths:
+      - 'nova-syndicate/**'
+      - '.github/**'
+      - '.gitleaks.toml'
   workflow_dispatch:
 
 jobs:
@@ -62,7 +71,7 @@ jobs:
               empty-values: disable
               key-duplicates: enable  # On garde celle-ci, c'est un vrai bug
               octal-values: disable
-          file_or_dir: '.'
+          file_or_dir: 'nova-syndicate'
           strict: false  # Warnings autorisés, seuls les errors font fail
 
   # === MARKDOWN LINT ===
@@ -74,7 +83,7 @@ jobs:
       - name: Run markdownlint
         uses: DavidAnson/markdownlint-cli2-action@v23
         with:
-          globs: '**/*.md'
+          globs: 'nova-syndicate/**/*.md'
           config: |
             {
               "default": true,
@@ -96,6 +105,7 @@ jobs:
         uses: ludeeus/action-shellcheck@master
         with:
           severity: warning
+          scandir: './nova-syndicate'
           ignore_paths: |
             Build
         continue-on-error: true
@@ -110,8 +120,8 @@ jobs:
         uses: hashicorp/setup-terraform@v4
       - name: Terraform fmt check
         run: |
-          if [ -d "Build/terraform" ]; then
-            cd Build/terraform
+          if [ -d "nova-syndicate/Build/terraform" ]; then
+            cd nova-syndicate/Build/terraform
             terraform fmt -check -recursive -diff || echo "::warning::Terraform files need formatting (run 'terraform fmt')"
           fi
         continue-on-error: true

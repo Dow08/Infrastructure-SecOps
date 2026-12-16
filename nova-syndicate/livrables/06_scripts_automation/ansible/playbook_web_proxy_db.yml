@@ -8,7 +8,7 @@
   vars:
     db_name: novalab
     db_user: novauser
-    db_password: <DB_PASSWORD>
+    db_password: "{{ vault_db_password }}"
   tasks:
     - name: Install MariaDB
       apt:
